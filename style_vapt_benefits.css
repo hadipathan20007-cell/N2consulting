@@ -1,0 +1,23 @@
+/* VAPT page (vapt.html) benefits image grid */
+
+.benefits-grid{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:20px;
+}
+
+.benefit-item{
+    background:#161f32;
+    padding:20px;
+    border-radius:10px;
+    border:1px solid rgba(0,212,255,.12);
+    box-shadow:0 0 25px rgba(0,212,255,.08);
+}
+
+.benefit-item h3{
+    margin-top:10px;
+    font-size:18px;
+    color:#00d4ff;
+}
+

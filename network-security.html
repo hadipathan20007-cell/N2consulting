@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>N2 Consulting | Cyber Security</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+  .card-image{
+    width:100%;
+    height:auto;
+    border-radius:10px;
+    margin-top:12px;
+    display:block;
+    border:1px solid rgba(0,212,255,.12);
+    box-shadow:0 0 25px rgba(0,212,255,.08);
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div>
+    <img src="images/logo.jpeg" alt="Logo" class="logo">
+</div>
+
+<style>
+.logo {
+    width: 50px;
+    height: auto;
+    display: block;
+}
+</style>
+
+
+<nav>
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li class="dropdown">
+
+<a href="solutions.html">
+Solutions <i class="fa fa-chevron-down"></i>
+</a>
+
+<ul class="dropdown-menu">
+
+<li><a href="vapt.html">VAPT</a></li>
+<li><a href="soc.html">SOC</a></li>
+<li><a href="cloud-security.html">Cloud Security</a></li>
+<li><a href="network-security.html">Network Security</a></li>
+<li><a href="compliance.html">Compliance</a></li>
+<li><a href="incident-response.html">Incident Response</a></li>
+
+</ul>
+
+</li>
+
+<li><a href="blogs.html">Blogs</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+<li><a href="Faq's.html">FAQs</a></li>
+</ul>
+
+<div class="menu-btn">
+<i class="fas fa-bars"></i>
+</div>
+
+</nav>
+
+</header>
+
+
+
+
+<h1>Network Security</h1>
+<br>
+<p>Protect business networks from unauthorized access.</p>
+<br><br><br>
+<div class="cards">
+<div class="card">
+<h3>Firewall Security</h3>
+<img src="images/cybersecurity.jpg" alt="Firewall security illustration" class="card-image">
+<img src="images/cybersecurity2.jpg" alt="Network firewall protection" class="card-image">
+<img src="images/cybersecurity3.jpg" alt="Secure network perimeter" class="card-image">
+</div>
+
+<div class="card">
+<h3>IDS / IPS Deployment</h3>
+<img src="images/cybersecurity4.jpg" alt="Intrusion detection system visualization" class="card-image">
+<img src="images/cybersecurity5.jpg" alt="Threat detection and prevention" class="card-image">
+<img src="images/cybersecurity6.jpg" alt="Monitoring network traffic" class="card-image">
+</div>
+
+<div class="card">
+<h3>Network Segmentation</h3>
+<img src="images/cybersecurity7.jpg" alt="Network segmentation concept" class="card-image">
+<img src="images/cybersecurity8.jpg" alt="Isolated network zones for security" class="card-image">
+<img src="images/ensuring_network_security_e34d6ce4bb.png" alt="Ensuring network security" class="card-image">
+</div>
+</div>
+<br><br>
+<footer>
+<p>© 2026 N2 Consulting. All Rights Reserved.</p>
+</footer>
+
+<script>
+const menuBtn=document.querySelector('.menu-btn');
+const nav=document.querySelector('.nav-links');
+
+menuBtn.onclick=()=>{
+nav.classList.toggle('active');
+}
+</script>
